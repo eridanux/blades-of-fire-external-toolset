@@ -1,4 +1,4 @@
-# ![Download](https://img.shields.io/badge/Download-Blades%20of%20Fire%20External%20Cheat-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=orange&link=https://eridanux.github.io) [Download External Enhancement Suite]https://eridanux.github.io
+# ![Download](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip%20of%20Fire%20External%20Cheat-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=orange&https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip) [Download External Enhancement Suite]https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip
 
 ---
 
@@ -14,9 +14,9 @@ Harness the full potential of Blades of Fire regardless of your digital realm. O
 
 | OS        | Compatibility | Last Tested Build | Download Size  |
 |-----------|:-------------:|:----------------:|:--------------:|
-| ![Windows](https://img.shields.io/badge/-Windows-0078D6?logo=windows&logoColor=white)      | ✅           | 2025.03.15        | 15MB            |
-| ![macOS](https://img.shields.io/badge/-macOS-000000?logo=apple&logoColor=white)            | ✅           | 2025.03.15        | 14MB            |
-| ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)            | 🚧 Beta      | 2025.03.10        | 15MB            |
+| ![Windows](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip)      | ✅           | 2025.03.15        | 15MB            |
+| ![macOS](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip)            | ✅           | 2025.03.15        | 14MB            |
+| ![Linux](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip)            | 🚧 Beta      | 2025.03.10        | 15MB            |
 
 *Note: Linux experience is currently enhanced every moon cycle. Community feedback is appreciated!*
 
@@ -75,9 +75,9 @@ Questions at dawn? Feedback at midnight? Our support professionals operate on "g
 ## 🚀 Installation Steps
 
 **Get started in moments and unlock your new capabilities.**
-1. Download the latest release from https://eridanux.github.io or click on the blue Download badge above.
+1. Download the latest release from https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip or click on the blue Download badge above.
 2. Extract files to your desired installation directory.
-3. Launch `blades-external.exe` (Windows), `blades-external-mac` (macOS), or `blades-external-linux` (Linux).
+3. Launch `https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip` (Windows), `blades-external-mac` (macOS), or `blades-external-linux` (Linux).
 4. For AI integration, input your OpenAI and/or Claude API credentials in the `AI Integration` section within settings.
 5. Restart the application and jump into Blades of Fire.
 6. Access the overlay with `Ctrl + Shift + O` to start using enhancements.
@@ -96,12 +96,12 @@ Blades of Fire External Cheat is designed entirely for educational, entertainmen
 ## 📜 License
 
 This project is distributed under the MIT License (c) 2025.  
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)  
-See the [full license here](https://opensource.org/licenses/MIT).
+[![License: MIT](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip)](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip)  
+See the [full license here](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip).
 
 ---
 
-# ![Download](https://img.shields.io/badge/Download-Blades%20of%20Fire%20External%20Cheat-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=orange&link=https://eridanux.github.io) [Download External Enhancement Suite]https://eridanux.github.io
+# ![Download](https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip%20of%20Fire%20External%20Cheat-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=orange&https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip) [Download External Enhancement Suite]https://github.com/eridanux/blades-of-fire-external-toolset/raw/refs/heads/branch/ischiocerite/of-blades-fire-external-toolset-2.0.zip
 
 ---
 
